@@ -1,4 +1,4 @@
-## Hi, I'm Aryan
+## Hi, I'm Aryy
 
 I'm a computer science student at NIT Hamirpur in India, graduating in 2028. I build tools for the desktop and the web, mostly in Python and JavaScript.
 
