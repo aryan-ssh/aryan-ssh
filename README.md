@@ -5,16 +5,16 @@ I'm a computer science student at NIT Hamirpur in India, graduating in 2028. I b
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/pixel-Neko/Remote-Desktop-On-Android"><img src="images/remote-screen.jpg" alt="A phone showing and controlling the desktop of the laptop behind it"></a>
+      <a href="https://github.com/aryan-ssh/Remote-Desktop-On-Android"><img src="images/remote-screen.jpg" alt="A phone showing and controlling the desktop of the laptop behind it"></a>
       <br>
-      <b><a href="https://github.com/pixel-Neko/Remote-Desktop-On-Android">Remote Screen</a></b>
+      <b><a href="https://github.com/aryan-ssh/Remote-Desktop-On-Android">Remote Screen</a></b>
       <br>
       See and control a Linux or Windows computer from your phone.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/pixel-Neko/elaborate-my-repo"><img src="images/elaborate-my-repo.jpg" alt="A map of the files in the Hono project. With context.ts selected, it says 223 other files could be affected by a change."></a>
+      <a href="https://github.com/aryan-ssh/elaborate-my-repo"><img src="images/elaborate-my-repo.jpg" alt="A map of the files in the Hono project. With context.ts selected, it says 223 other files could be affected by a change."></a>
       <br>
-      <b><a href="https://github.com/pixel-Neko/elaborate-my-repo">Elaborate My Repo</a></b>
+      <b><a href="https://github.com/aryan-ssh/elaborate-my-repo">Elaborate My Repo</a></b>
       <br>
       See which files a change could affect in a JavaScript or TypeScript repo.
     </td>
